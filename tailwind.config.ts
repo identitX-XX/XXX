@@ -8,7 +8,6 @@ const config: Config = {
     "./lib/**/*.{ts,tsx}",
     "./data/**/*.{ts,tsx}",
     "./traversee/**/*.{ts,tsx}",
-    "./seconde-vie/**/*.{ts,tsx}",
   ],
   theme: {
     extend: {
