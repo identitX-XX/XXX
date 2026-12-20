@@ -61,6 +61,7 @@ export const NAV_GROUPS: {
       { href: "/quete", label: "La Quête" },
       { href: "/progression", label: "Progression" },
       { href: "/x-sens", label: "Ma transition" },
+      { href: "/seconde-vie", label: "Seconde vie" },
       { href: "/explorer", label: "Explorer" },
       { href: "/ressources", label: "Ressources" },
     ],
